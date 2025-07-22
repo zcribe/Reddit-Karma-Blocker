@@ -24,6 +24,6 @@
   },
   "homepage": "https://github.com/zcribe/Reddit-Karma-Blocker#readme",
   "devDependencies": {
-    "cypress": "^10.9.0"
+    "cypress": "^14.5.2"
   }
 }
